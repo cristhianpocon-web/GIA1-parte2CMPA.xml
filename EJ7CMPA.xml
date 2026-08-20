@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Ensaladas>
+    <Ensalada> <!--- Ensalada César-->
+        <Nombre>Ensalada César</Nombre>
+        <Ingredientes>Lechuga, pollo, queso parmesano, crutones y aderezo César</Ingredientes>
+        <Instrucciones>Lavar y cortar la lechuga, agregar pollo, queso, crutones y aderezo.</Instrucciones>
+        <Calorias>350 kcal</Calorias>
+        <TipoDeEnsalada>Con pollo</TipoDeEnsalada>
+    </Ensalada>
+
+    <Ensalada> <!--- Ensalada Griega-->
+        <Nombre>Ensalada Griega</Nombre>
+        <Ingredientes>Tomate, pepino, cebolla, aceitunas, queso feta y aceite de oliva</Ingredientes>
+        <Instrucciones>Cortar los vegetales, mezclar con aceitunas y queso feta, y aderezar con aceite de oliva.</Instrucciones>
+        <Calorias>250 kcal</Calorias>
+        <TipoDeEnsalada>Vegetariana</TipoDeEnsalada>
+    </Ensalada>
+    
+    <Ensalada> <!--- Ensalada de Atún-->
+        <Nombre>Ensalada de Atún</Nombre>
+        <Ingredientes>Lechuga, atún, huevo duro, tomate, cebolla y aderezo de mayonesa</Ingredientes>
+        <Instrucciones>Lavar y cortar la lechuga, agregar atún, huevo duro, tomate, cebolla y aderezo.</Instrucciones>
+        <Calorias>400 kcal</Calorias>
+        <TipoDeEnsalada>Con pescado</TipoDeEnsalada>
+    </Ensalada>
+
+    <Ensalada> <!--- Ensalada Caprese-->
+        <Nombre>Ensalada Caprese</Nombre>
+        <Ingredientes>Tomate, mozzarella, albahaca, aceite de oliva y vinagre balsámico</Ingredientes>
+        <Instrucciones>Cortar el tomate y la mozzarella, colocar albahaca, rociar con aceite de oliva y vinagre balsámico.</Instrucciones>
+        <Calorias>300 kcal</Calorias>
+        <TipoDeEnsalada>Vegetariana</TipoDeEnsalada>
+    </Ensalada>
+
+    <Ensalada> <!--- Ensalada de Quinoa-->
+        <Nombre>Ensalada de Quinoa</Nombre>
+        <Ingredientes>Quinoa, pepino, tomate, cebolla, perejil, limón y aceite de oliva</Ingredientes>
+        <Instrucciones>Cocinar la quinoa, mezclar con los vegetales picados y aderezar con limón y aceite de oliva.</Instrucciones>
+        <Calorias>350 kcal</Calorias>
+        <TipoDeEnsalada>Vegetariana</TipoDeEnsalada>
+    </Ensalada>
+</Ensaladas>

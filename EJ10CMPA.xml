@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProyectosDesarrolloSoftware>
+    <Proyecto>
+        <NombreDelProyecto>Sistema de Biblioteca</NombreDelProyecto>
+        <Objetivos>Administrar libros, usuarios, préstamos y devoluciones.</Objetivos>
+        <TecnologiasUtilizadas>Java, MySQL, NetBeans</TecnologiasUtilizadas>
+        <MiembrosDelEquipo>Juan, Carlos, María y Ana</MiembrosDelEquipo>
+        <FechaDeEntrega>2026-09-15</FechaDeEntrega>
+    </Proyecto>
+
+    <Proyecto>
+        <NombreDelProyecto>Tienda Virtual</NombreDelProyecto>
+        <Objetivos>Crear una plataforma para mostrar productos y gestionar compras en línea.</Objetivos>
+        <TecnologiasUtilizadas>HTML, CSS, JavaScript, PHP y MySQL</TecnologiasUtilizadas>
+        <MiembrosDelEquipo>Pedro, Luis, Sofía y Daniel</MiembrosDelEquipo>
+        <FechaDeEntrega>2026-10-01</FechaDeEntrega>
+    </Proyecto>
+
+    <Proyecto>
+        <NombreDelProyecto>Sistema de Inventario</NombreDelProyecto>
+        <Objetivos>Controlar productos, existencias, entradas y salidas de una empresa.</Objetivos>
+        <TecnologiasUtilizadas>Python, SQLite y Visual Studio Code</TecnologiasUtilizadas>
+        <MiembrosDelEquipo>Andrea, Miguel y José</MiembrosDelEquipo>
+        <FechaDeEntrega>2026-09-30</FechaDeEntrega>
+    </Proyecto>
+
+    <Proyecto>
+        <NombreDelProyecto>Aplicación de Citas Médicas</NombreDelProyecto>
+        <Objetivos>Permitir registrar pacientes, médicos y programar citas.</Objetivos>
+        <TecnologiasUtilizadas>Java, MySQL, NetBeans</TecnologiasUtilizadas>
+        <MiembrosDelEquipo>Kevin, Laura, Carlos y Elena</MiembrosDelEquipo>
+        <FechaDeEntrega>2026-11-10</FechaDeEntrega>
+    </Proyecto>
+
+    <Proyecto>
+        <NombreDelProyecto>Aplicación de Control Escolar</NombreDelProyecto>
+        <Objetivos>Gestionar estudiantes, cursos, calificaciones y asistencia.</Objetivos>
+        <TecnologiasUtilizadas>Java, MySQL, HTML y CSS</TecnologiasUtilizadas>
+        <MiembrosDelEquipo>Diego, Sofía, Marcos y Valeria</MiembrosDelEquipo>
+        <FechaDeEntrega>2026-11-25</FechaDeEntrega>
+    </Proyecto>
+</ProyectosDesarrolloSoftware>

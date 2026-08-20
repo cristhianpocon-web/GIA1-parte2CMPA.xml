@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TarjetasGraficas>
+    <TarjetaGrafica> <!--- Tarjeta Gráfica NVIDIA GeForce RTX 4060-->
+        <Fabricante>NVIDIA</Fabricante>
+        <Modelo>GeForce RTX 4060</Modelo>
+        <MemoriaVRAM>8 GB GDDR6</MemoriaVRAM>
+        <ResolucionMaxima>7680 x 4320</ResolucionMaxima>
+        <PuertosDeConexion>HDMI 2.1, DisplayPort 1.4a</PuertosDeConexion>
+    </TarjetaGrafica>
+
+    <TarjetaGrafica> <!--- Tarjeta Gráfica NVIDIA GeForce RTX 5090-->
+        <Fabricante>NVIDIA</Fabricante>
+        <Modelo>GeForce RTX 5090</Modelo>
+        <MemoriaVRAM>32 GB GDDR7</MemoriaVRAM>
+        <ResolucionMaxima>8K (7680 × 4320 píxeles) con soporte avanzado de IA y ray tracing</ResolucionMaxima>
+        <PuertosDeConexion> DisplayPort 2.1 / 2.1a y HDMI 2.1a</PuertosDeConexion>
+    </TarjetaGrafica>
+
+    <TarjetaGrafica> <!--- Tarjeta Gráfica NVIDIA GeForce RTX 4070 Ti-->
+        <Fabricante>NVIDIA</Fabricante>
+        <Modelo>GeForce RTX 4070 Ti</Modelo>
+        <MemoriaVRAM>12 GB GDDR6X</MemoriaVRAM>
+        <ResolucionMaxima>7680 x 4320</ResolucionMaxima>
+        <PuertosDeConexion>HDMI 2.1, DisplayPort 1.4a</PuertosDeConexion>
+    </TarjetaGrafica>
+
+    <TarjetaGrafica> <!--- Tarjeta Gráfica AMD Radeon RX 7800 XT-->
+        <Fabricante>AMD</Fabricante>
+        <Modelo>Radeon RX 7800 XT</Modelo>
+        <MemoriaVRAM>16 GB GDDR6</MemoriaVRAM>
+        <ResolucionMaxima>7680 x 4320</ResolucionMaxima>
+        <PuertosDeConexion>HDMI 2.1, DisplayPort 1.4a</PuertosDeConexion>
+    </TarjetaGrafica>
+
+    <TarjetaGrafica> <!--- Tarjeta Gráfica NVIDIA GeForce RTX 4080-->
+        <Fabricante>NVIDIA</Fabricante>
+        <Modelo>GeForce RTX 4080</Modelo>
+        <MemoriaVRAM>16 GB GDDR6X</MemoriaVRAM>
+        <ResolucionMaxima>7680 x 4320</ResolucionMaxima>
+        <PuertosDeConexion>HDMI 2.1, DisplayPort 1.4a</PuertosDeConexion>
+    </TarjetaGrafica>
+</TarjetasGraficas>

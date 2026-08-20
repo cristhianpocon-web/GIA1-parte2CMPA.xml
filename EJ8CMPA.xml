@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sopas>
+    <Sopa> <!--- Sopa de Pollo-->
+        <Nombre>Sopa de Pollo</Nombre>
+        <Ingredientes>Pollo, zanahoria, papa, apio, cebolla, tomate y agua</Ingredientes>
+        <Instrucciones>Cocinar el pollo, agregar los vegetales y hervir hasta que estén suaves.</Instrucciones>
+        <TiempoDePreparacion>60 minutos</TiempoDePreparacion>
+        <Sabor>Suave y casero</Sabor>
+    </Sopa>
+
+    <Sopa> <!--- Sopa de Tomate-->
+        <Nombre>Sopa de Tomate</Nombre>
+        <Ingredientes>Tomate, cebolla, ajo, albahaca, caldo de verduras y aceite de oliva</Ingredientes>
+        <Instrucciones>Saltear la cebolla y el ajo, agregar los tomates y el caldo, cocinar y licuar.</Instrucciones>
+        <TiempoDePreparacion>45 minutos</TiempoDePreparacion>
+        <Sabor>Fresco y ligero</Sabor>
+    </Sopa>
+
+    <Sopa> <!--- Sopa de Lentejas-->
+        <Nombre>Sopa de Lentejas</Nombre>
+        <Ingredientes>Lentejas, zanahoria, papa, cebolla, ajo, tomate y caldo de verduras</Ingredientes>
+        <Instrucciones>Cocinar las lentejas con los vegetales y el caldo hasta que estén tiernas.</Instrucciones>
+        <TiempoDePreparacion>50 minutos</TiempoDePreparacion>
+        <Sabor>Rico y nutritivo</Sabor>
+    </Sopa>
+
+    <Sopa> <!--- Sopa de Calabaza-->
+        <Nombre>Sopa de Calabaza</Nombre>
+        <Ingredientes>Calabaza, cebolla, ajo, caldo de verduras, crema y especias</Ingredientes>
+        <Instrucciones>Saltear la cebolla y el ajo, agregar la calabaza y el caldo, cocinar y licuar.</Instrucciones>
+        <TiempoDePreparacion>40 minutos</TiempoDePreparacion>
+        <Sabor>Dulce y cremoso</Sabor>
+    </Sopa>
+
+    <Sopa> <!--- Sopa de Mariscos-->
+        <Nombre>Sopa de Mariscos</Nombre>
+        <Ingredientes>Mariscos variados, cebolla, ajo, tomate, caldo de pescado y especias</Ingredientes>
+        <Instrucciones>Saltear la cebolla y el ajo, agregar los mariscos y el caldo, cocinar hasta que estén listos.</Instrucciones>
+        <TiempoDePreparacion>55 minutos</TiempoDePreparacion>
+        <Sabor>Delicioso y sabroso</Sabor>
+    </Sopa>
+</Sopas>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Pasteles>
+    <Pastel> <!--- Pastel de Chocolate-->
+        <Nombre>Pastel de Chocolate</Nombre>
+        <Ingredientes>Harina, azúcar, cacao, huevos, leche, mantequilla, polvo de hornear</Ingredientes>
+        <Instrucciones>Mezclar los ingredientes, colocar la mezcla en un molde y hornear hasta que esté completamente cocido.</Instrucciones>
+        <TiempoDeCoccion>40 minutos</TiempoDeCoccion>
+        <NivelDeDificultad>Fácil</NivelDeDificultad>
+    </Pastel>
+
+    <Pastel> <!--- Pastel de Vainilla-->
+        <Nombre>Pastel de Vainilla</Nombre>
+        <Ingredientes>Harina, azúcar, huevos, leche, mantequilla, vainilla, polvo de hornear</Ingredientes>
+        <Instrucciones>Batir los huevos con el azúcar, agregar los demás ingredientes y hornear.</Instrucciones>
+        <TiempoDeCoccion>35 minutos</TiempoDeCoccion>
+        <NivelDeDificultad>Fácil</NivelDeDificultad>
+    </Pastel>
+
+    <Pastel> <!--- Pastel de Zanahoria-->
+        <Nombre>Pastel de Zanahoria</Nombre>
+        <Ingredientes>Harina, zanahoria, azúcar, huevos, aceite, canela y nueces</Ingredientes>
+        <Instrucciones>Mezclar todos los ingredientes, colocar en un molde y hornear hasta que esté dorado.</Instrucciones>
+        <TiempoDeCoccion>45 minutos</TiempoDeCoccion>
+        <NivelDeDificultad>Medio</NivelDeDificultad>
+    </Pastel>
+
+    <Pastel> <!--- Pastel de Fresa-->
+        <Nombre>Pastel de Fresa</Nombre>
+        <Ingredientes>Harina, azúcar, huevos, leche, mantequilla, fresas y crema</Ingredientes>
+        <Instrucciones>Preparar el bizcocho, hornear y decorar con crema y fresas frescas.</Instrucciones>
+        <TiempoDeCoccion>40 minutos</TiempoDeCoccion>
+        <NivelDeDificultad>Medio</NivelDeDificultad>
+    </Pastel>
+
+    <Pastel> <!--- Pastel de Tres Leches-->
+        <Nombre>Pastel de Tres Leches</Nombre>
+        <Ingredientes>Harina, huevos, azúcar, leche evaporada, leche condensada, crema de leche y vainilla</Ingredientes>
+        <Instrucciones>Preparar y hornear el bizcocho. Luego bañarlo con las tres leches y refrigerar.</Instrucciones>
+        <TiempoDeCoccion>40 minutos</TiempoDeCoccion>
+        <NivelDeDificultad>Medio</NivelDeDificultad>
+    </Pastel>
+</Pasteles>
